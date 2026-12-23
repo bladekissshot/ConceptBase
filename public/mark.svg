@@ -1,0 +1,4 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40">
+<defs><linearGradient id="brand" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9580ff"/><stop offset="1" stop-color="#5435eb"/></linearGradient></defs>
+<path d="M2 24 20 33 38 24V29L20 39 2 29Z" fill="#4835d6"/><path d="M2 16 20 25 38 16V21L20 31 2 21Z" fill="#7454f6"/><path d="M20 1 39 11 20 22 1 11Z" fill="url(#brand)"/><path d="m20 8 6 3-6 3.5-6-3.5Z" fill="white"/>
+</svg>

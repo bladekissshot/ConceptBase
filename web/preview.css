@@ -1,0 +1,436 @@
+.preview {
+  width: 100%;
+  aspect-ratio: 1.85;
+  display: grid;
+  place-items: center;
+  position: relative;
+  overflow: hidden;
+  isolation: isolate;
+  container-type: inline-size;
+  background: linear-gradient(120deg, #e4e3ff, #f0f3ff);
+  color: #6357de;
+  font-size: 4cqw;
+  user-select: none;
+}
+.preview * {
+  box-sizing: border-box;
+}
+.preview > svg {
+  display: block;
+}
+.p-glass {
+  background:
+    radial-gradient(96% 169% at 19% 5%, #9ed9ff 0%, #859cff 27%, #925bff 47%, transparent 63%),
+    linear-gradient(100deg, #d9baff, #fe93d8 55%, #ffdbad);
+}
+.p-glass i,
+.p-dof i {
+  position: absolute;
+  border-radius: 100%;
+}
+.p-glass i:nth-child(1) {
+  width: 55%;
+  aspect-ratio: 1;
+  top: 13%;
+  left: 0;
+  background: radial-gradient(at 25% 12%, #b2ffff, #5691ff 33%, #5933e8 60%, #eea1f7);
+  transform: rotate(-43deg);
+}
+.p-glass i:nth-child(2) {
+  width: 54%;
+  aspect-ratio: 1;
+  top: -7%;
+  left: 53%;
+  background: radial-gradient(at 30% 22%, #ffe0ab, #ff91ae 30%, #d361ec 63%, #7964ef);
+}
+.p-glass i:nth-child(3) {
+  width: 46%;
+  aspect-ratio: 1;
+  top: 56%;
+  left: 35%;
+  background: linear-gradient(140deg, #ffa9ef, #ff7ca3 23%, #5747de 58%);
+}
+.credit {
+  width: 61%;
+  aspect-ratio: 1.69;
+  position: relative;
+  border: 1px solid #ffffffbf;
+  box-shadow:
+    inset 0 0 10px #ffffff30,
+    0 3cqw 7cqw #39267a36;
+  background: linear-gradient(122deg, #ffffff53, #ffffff14);
+  border-radius: 4.2cqw;
+  transform: rotate(-10deg);
+  color: white;
+}
+.credit strong {
+  position: absolute;
+  left: 10%;
+  top: 14%;
+  font: 600 5.5cqw/1.2 Arial;
+  letter-spacing: -0.25cqw;
+}
+.credit span {
+  position: absolute;
+  left: 10%;
+  bottom: 16%;
+  font: 500 3cqw/1 monospace;
+  letter-spacing: 0.06cqw;
+}
+.credit b,
+.credit b:before {
+  position: absolute;
+  width: 8cqw;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fffc;
+  right: 9%;
+  top: 16%;
+}
+.credit b:before {
+  content: '';
+  right: 64%;
+  top: 0;
+  background: #ffffffa8;
+}
+.p-skeleton,
+.p-static,
+.p-whitespace,
+.p-tabs {
+  background: linear-gradient(122deg, #e3e8f8, #f1f4fb 55%, #e0e6f7);
+}
+.mock {
+  position: relative;
+  overflow: hidden;
+  background: white;
+  border: 1px solid #fff;
+  width: 70%;
+  padding: 6%;
+  border-radius: 4cqw;
+  box-shadow: 0 2cqw 5cqw #5664831c;
+}
+.mock div,
+.mock b,
+.mock i,
+.tabset i {
+  background: #e4e8f2;
+  border-radius: 2cqw;
+  display: block;
+  height: 2.7cqw;
+}
+.mock div {
+  float: left;
+  width: 12cqw;
+  height: 12cqw;
+  margin-right: 4cqw;
+  border-radius: 50%;
+  background: #dfe4ef;
+}
+.mock b {
+  margin-top: 1.6cqw;
+  width: 41%;
+  margin-left: 16cqw;
+  height: 3.5cqw;
+  background: #d9dfed;
+}
+.mock b + b {
+  width: 26%;
+  height: 2.6cqw;
+  margin-top: 2.3cqw;
+}
+.mock i {
+  margin-top: 3.1cqw;
+  clear: both;
+}
+.mock i:nth-child(4) {
+  margin-top: 6cqw;
+}
+.mock i:last-child {
+  width: 68%;
+}
+.p-skeleton .mock {
+  animation: shimmer 2s linear infinite;
+  background-image: linear-gradient(white, white);
+}
+.p-skeleton .mock:after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(100deg, transparent 28%, #ffffff99 51%, transparent 73%);
+  animation: inherit;
+}
+@keyframes shimmer {
+  0% {
+    translate: -110%;
+  }
+  85%,
+  100% {
+    translate: 110%;
+  }
+}
+.p-skeleton .mock {
+  animation-name: none;
+}
+.p-skeleton .mock:after {
+  animation-name: shimmer;
+}
+.p-bloom {
+  background: radial-gradient(
+    ellipse at 50% 77%,
+    #c951ff 0,
+    #7932d6 11%,
+    #320c71 32%,
+    #19083c 49%,
+    #090525 78%
+  );
+}
+.floor,
+.reflection {
+  position: absolute;
+  inset: 73% 0 0;
+  background:
+    linear-gradient(180deg, #26095833, #08021dcc),
+    repeating-linear-gradient(1deg, #18032f35 1px, transparent 2px, transparent 3px);
+  box-shadow: 0 -1px 10px #2f125a;
+}
+.ring {
+  position: absolute;
+  width: 33cqw;
+  height: 33cqw;
+  top: 14%;
+  border-radius: 50%;
+  border: 1.3cqw solid #fff8ff;
+  box-shadow:
+    inset 0 0 1cqw 0.6cqw #ff59ff,
+    inset 0 0 6cqw 2cqw #a618ff,
+    0 0 1cqw 0.5cqw #f643ff,
+    0 0 5cqw 2.5cqw #701aff;
+}
+.reflection {
+  background:
+    repeating-linear-gradient(177deg, #20053c38 1px, transparent 3px, transparent 5px),
+    radial-gradient(ellipse at top, white, #ffafff 6%, #d642ff 16%, transparent 57%);
+  filter: blur(2px);
+  box-shadow: none;
+}
+.panorama,
+.chart,
+.dust,
+.silk {
+  width: 100%;
+  height: 100%;
+  position: absolute;
+  inset: 0;
+}
+.p-parallax:hover .panorama > g {
+  transition: translate 1.5s;
+  translate: -2%;
+}
+.p-parallax:hover .panorama > g:last-of-type {
+  translate: -7%;
+}
+.silk {
+  background:
+    radial-gradient(ellipse at 8% 28%, #ffbe89 8%, transparent 54%),
+    radial-gradient(ellipse at 24% 103%, #ff52ce 5%, #ff85a3 24%, transparent 51%),
+    radial-gradient(ellipse at 94% 86%, #8274ff 7%, transparent 59%),
+    radial-gradient(ellipse at 74% 2%, #97fffa 5%, #71abff 30%, transparent 58%), #ffc3f5;
+}
+.p-bezier {
+  background-size: 7cqw 7cqw;
+  background-image:
+    linear-gradient(#8f8ed71f 1px, transparent 1px),
+    linear-gradient(90deg, #8f8ed71f 1px, transparent 1px);
+  background-color: #f2efff;
+}
+.p-dof {
+  background: linear-gradient(30deg, #b44781, #f9b8be 50%, #ffdad4);
+}
+.p-dof i {
+  aspect-ratio: 1;
+  background: radial-gradient(at 34% 20%, white, #ffd0be 6%, #ff8794 33%, #ce285f 60%, #ef7893 76%);
+  box-shadow: 0 10px 20px #67174f40;
+  width: 15%;
+}
+.p-dof i:nth-child(1) {
+  left: 17%;
+  top: 15%;
+}
+.p-dof i:nth-child(2) {
+  width: 29%;
+  top: 23%;
+  left: 37%;
+  z-index: 1;
+}
+.p-dof i:nth-child(3) {
+  width: 43%;
+  top: 45%;
+  left: 73%;
+}
+.p-dof i:nth-child(4) {
+  width: 35%;
+  top: 56%;
+  left: -5%;
+}
+.p-dof i:nth-child(5) {
+  top: 5%;
+  left: 70%;
+}
+.p-dof i:nth-child(6) {
+  top: -20%;
+  left: 34%;
+}
+.p-dof i:nth-child(7) {
+  top: 85%;
+  left: 50%;
+}
+.p-particles {
+  background: radial-gradient(at 70% 40%, #182a61, #080d2b 74%);
+}
+.dust {
+  filter: drop-shadow(0 0 4px #7ad9ff);
+}
+.live .dust {
+  animation: orbit 24s linear infinite;
+  scale: 1.5;
+}
+@keyframes orbit {
+  to {
+    rotate: 360deg;
+  }
+}
+.p-wire {
+  background: radial-gradient(ellipse, #173955, #041726);
+}
+.tabset,
+.meter {
+  background: white;
+  width: 74%;
+  border-radius: 4cqw;
+  padding: 5%;
+  box-shadow: 0 2cqw 6cqw #46458517;
+  font-size: 3.4cqw;
+  color: #56546e;
+}
+.tabset div {
+  display: flex;
+  gap: 8%;
+  border-bottom: 1px solid #ddd;
+}
+.tabset span {
+  padding: 1cqw 2cqw 3cqw;
+}
+.tabset .sel {
+  color: #6850fa;
+  border-bottom: 2px solid;
+}
+.tabset p {
+  margin: 3cqw 0;
+}
+.meter span {
+  float: right;
+}
+.meter div {
+  height: 3cqw;
+  border-radius: 3cqw;
+  background: #e3ebf3;
+  margin-top: 4cqw;
+}
+.meter i {
+  height: 100%;
+  display: block;
+  border-radius: inherit;
+  background: linear-gradient(100deg, #5545f2, #46c0fa);
+}
+.p-progress {
+  background: linear-gradient(130deg, #acf3ea, #b1d2ff);
+}
+.p-typewriter,
+.p-split {
+  background: linear-gradient(130deg, #132442, #070817);
+}
+.p-typewriter strong {
+  color: #86ffcf;
+  white-space: nowrap;
+  overflow: hidden;
+  width: 13ch;
+  border-right: 2px solid;
+  font: 600 7cqw monospace;
+}
+.live.p-typewriter strong {
+  animation:
+    type steps(13) infinite,
+    blink 0.5s infinite alternate;
+}
+@keyframes type {
+  0% {
+    width: 0;
+  }
+  76%,
+  100% {
+    width: 13ch;
+  }
+}
+@keyframes blink {
+  to {
+    border-color: transparent;
+  }
+}
+.p-shadow {
+  background: #ebeff7;
+}
+.p-shadow div,
+.glyph {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(155deg, #fff, #e9edf6);
+  border-radius: 7cqw;
+  width: 31%;
+  aspect-ratio: 1;
+}
+.p-shadow svg {
+  width: 46%;
+  height: 46%;
+}
+.p-noise {
+  background: radial-gradient(circle at 43% 71%, #ffd762, #ff8a46 20%, #e74461 46%, #462068 90%);
+}
+.p-split b {
+  font: 900 12cqw Arial;
+  color: white;
+  letter-spacing: 0.3cqw;
+}
+.p-cache,
+.p-queue,
+.p-limit,
+.p-idem {
+  color: #148684;
+  background: linear-gradient(135deg, #b4eadd, #d6eff9);
+}
+.p-irony,
+.p-environment,
+.p-foreshadow,
+.p-loop {
+  color: #a55922;
+  background: linear-gradient(135deg, #f1b7ae, #ffebba);
+}
+.glyph {
+  box-shadow: 0 3cqw 6cqw #35227322;
+  background: #fffb;
+}
+.paused *,
+.paused *:after {
+  animation-play-state: paused !important;
+}
+.preview:not(.live) .mock:after {
+  animation-play-state: paused;
+}
+.card:hover .preview .mock:after {
+  animation-play-state: running;
+}
+@media (prefers-reduced-motion: reduce) {
+  .preview:not(.live) * {
+    transition: none !important;
+    animation: none !important;
+  }
+}

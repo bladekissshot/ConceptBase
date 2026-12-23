@@ -1,0 +1,28 @@
+{
+  "name": "conceptbase",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "tsc --noEmit && vite build",
+    "dev": "vite",
+    "start": "npm run build && cargo run --locked",
+    "test:web": "node tests/browser.mjs"
+  },
+  "dependencies": {
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "lucide-react": "0.468.0",
+    "three": "0.174.0"
+  },
+  "devDependencies": {
+    "@types/react": "18.3.28",
+    "@types/react-dom": "18.3.7",
+    "@types/three": "0.174.0",
+    "@vitejs/plugin-react": "4.7.0",
+    "typescript": "5.7.3",
+    "vite": "^6.4.1",
+    "playwright-core": "1.66.1",
+    "prettier": "^3.5.3"
+  }
+}

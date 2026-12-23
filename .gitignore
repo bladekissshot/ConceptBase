@@ -1,0 +1,10 @@
+node_modules/
+target/
+dist/
+*.log
+.test/
+.test-*.json
+.env*
+.DS_Store
+*.sqlite*
+*.db

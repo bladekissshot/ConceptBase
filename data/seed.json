@@ -1,0 +1,802 @@
+{
+  "concepts": [
+    {
+      "id": "glass",
+      "name": "玻璃拟态",
+      "aliases": [
+        "Glassmorphism"
+      ],
+      "summary": "利用半透明面板、背景模糊和边缘高光，模拟磨砂玻璃的质感。",
+      "description": "把半透明面板叠在有色背景上，用模糊削弱背景细节，再加一圈浅色描边，面板的边缘就会显现。背景太接近纯色时，这种效果很难看出来。",
+      "searchPhrases": [
+        "毛玻璃",
+        "背景模糊",
+        "透明卡片",
+        "磨砂玻璃"
+      ],
+      "examples": [
+        {
+          "title": "背景模糊",
+          "type": "demo",
+          "content": "glass",
+          "prompt": "设计一张悬浮于彩色渐变上的半透明卡片。只模糊卡片背后的画面，保留文字和边框的清晰度。"
+        }
+      ]
+    },
+    {
+      "id": "skeleton",
+      "name": "骨架屏",
+      "aliases": [
+        "Skeleton Screen",
+        "Skeleton",
+        "Skeleton Loader"
+      ],
+      "summary": "在内容加载完成前，用灰色占位块预先勾勒出页面结构。",
+      "description": "头像、标题和正文分别用相近尺寸的占位图形表示，实际内容到达后原位替换。占位与扫光可以分开使用，静态骨架也能表达布局。",
+      "searchPhrases": [
+        "Skeleton Loader",
+        "Skeleton",
+        "加载时的灰色占位块",
+        "页面没加载好先显示灰条",
+        "一道光扫过去"
+      ],
+      "examples": [
+        {
+          "title": "静态占位",
+          "type": "demo",
+          "content": "static"
+        },
+        {
+          "title": "扫光速度",
+          "type": "demo",
+          "content": "skeleton",
+          "prompt": "为个人资料卡生成骨架屏，用一个圆和两行短条占据头像与用户名的位置。下方保留正文的三行占位，叠加从左向右的柔和扫光。"
+        }
+      ]
+    },
+    {
+      "id": "bloom",
+      "name": "泛光",
+      "aliases": [
+        "Bloom"
+      ],
+      "summary": "让明亮区域的光线向周围扩散，产生柔和的发光效果。",
+      "description": "在渲染中分离较亮的区域，模糊后叠回原画面，亮物体周围就产生了光晕。下面用叠加的光层近似这个效果，调低强度可以看清轮廓。",
+      "searchPhrases": [
+        "发光",
+        "辉光",
+        "霓虹灯",
+        "光线溢出",
+        "光晕"
+      ],
+      "examples": [
+        {
+          "title": "光晕强度",
+          "type": "demo",
+          "content": "bloom",
+          "prompt": "在深色场景中竖起发光的紫色圆环，在边缘叠加可调强度的泛光，让光落在地面上并产生倒影。"
+        }
+      ]
+    },
+    {
+      "id": "parallax",
+      "name": "视差滚动",
+      "aliases": [
+        "Parallax Scrolling"
+      ],
+      "summary": "让前景与背景以不同速度移动，营造出空间的层次与纵深。",
+      "description": "视点移动时，近处物体在视野中的位移通常更大。把天空、远山和近景分开移动就能模拟这一线索。试着左右拖动滑块，留意近处山峰相对太阳的位移。",
+      "searchPhrases": [
+        "多层山",
+        "远处移动慢",
+        "滚动背景",
+        "横版游戏"
+      ],
+      "examples": [
+        {
+          "title": "视点位置",
+          "type": "demo",
+          "content": "parallax",
+          "prompt": "绘制日落时的蓝色群山，分成天空、远山和近景。横向移动视点时，越近的山移动得越快，太阳近似静止。"
+        }
+      ]
+    },
+    {
+      "id": "mesh",
+      "name": "网格渐变",
+      "aliases": [
+        "Mesh Gradient"
+      ],
+      "summary": "让多组色彩在二维平面中自然交融。",
+      "description": "在线性渐变中，颜色主要沿一个方向变化。网格渐变可以在不同位置设定颜色，再通过插值生成连续的过渡。这里用重叠的径向渐变近似展示。",
+      "searchPhrases": [
+        "彩色柔和背景",
+        "流体渐变",
+        "弥散光"
+      ],
+      "examples": [
+        {
+          "title": "色相旋转",
+          "type": "demo",
+          "content": "mesh",
+          "prompt": "用粉橙、浅紫与青蓝设计一张弥散渐变背景。让各色块在不同位置交叠，避免可见的硬边。"
+        }
+      ]
+    },
+    {
+      "id": "bezier",
+      "name": "贝塞尔曲线",
+      "aliases": [
+        "Bézier Curve"
+      ],
+      "summary": "用控制点塑造平滑路径和动画的速度变化。",
+      "description": "三次贝塞尔曲线有两个端点、两个控制点。用于缓动时，横轴是时间，纵轴是完成进度。曲线越陡的部分，动画变化越快。",
+      "searchPhrases": [
+        "缓动函数",
+        "动画曲线",
+        "Bezier",
+        "Easing"
+      ],
+      "examples": [
+        {
+          "title": "控制点高度",
+          "type": "demo",
+          "content": "bezier",
+          "prompt": "绘制一张带坐标网格的三次贝塞尔曲线图，显示控制点和虚线手柄。调整控制点高度时实时重绘曲线。"
+        }
+      ]
+    },
+    {
+      "id": "dof",
+      "name": "景深",
+      "aliases": [
+        "Depth of Field"
+      ],
+      "summary": "控制焦点前后保持清晰的空间范围。",
+      "description": "镜头对焦后，焦平面附近会有一段看起来清晰的区域。浅景深能把主体从前后景里分离出来。切换焦点，观察哪些球体的轮廓变清楚了。",
+      "searchPhrases": [
+        "背景虚化",
+        "浅景深",
+        "对焦",
+        "人物清晰背景模糊"
+      ],
+      "examples": [
+        {
+          "title": "焦点距离",
+          "type": "demo",
+          "content": "dof",
+          "prompt": "在粉色空间放置三排光滑球体。焦点前后的球体逐渐模糊，调节焦点可将注意力从近景移到远景。"
+        }
+      ]
+    },
+    {
+      "id": "particles",
+      "name": "粒子系统",
+      "aliases": [
+        "Particle System"
+      ],
+      "summary": "用大量微小元素的运动表现星尘、烟雾或火花。",
+      "description": "给每个粒子设置初始位置、大小、速度和寿命，简单规则叠加后就能形成复杂的整体运动。粒子数量直接影响画面的密度和渲染成本。",
+      "searchPhrases": [
+        "星云",
+        "星星",
+        "漫天光点",
+        "烟花"
+      ],
+      "examples": [
+        {
+          "title": "粒子数量",
+          "type": "demo",
+          "content": "particles",
+          "prompt": "在深蓝夜空中生成一条弧形粒子带，粒子大小和亮度随位置变化，整体缓慢旋转，数量可以调节。"
+        }
+      ]
+    },
+    {
+      "id": "tabs",
+      "name": "选项卡",
+      "aliases": [
+        "Tabs"
+      ],
+      "summary": "在同一块区域内切换同级内容。",
+      "description": "一排标签对应多个面板，每次只展示其中之一。适合需要快速切换的内容。如果用户必须对照多段信息，可以考虑把它们同时展开。",
+      "searchPhrases": [
+        "标签页",
+        "点击不同按钮切换下面内容",
+        "页签"
+      ],
+      "examples": [
+        {
+          "title": "当前面板",
+          "type": "demo",
+          "content": "tabs",
+          "prompt": "创建概览、活动、成员三个选项卡。切换时移动选中指示条并更新下方内容区域。"
+        }
+      ]
+    },
+    {
+      "id": "progress",
+      "name": "进度条",
+      "aliases": [
+        "Progress Bar"
+      ],
+      "summary": "以填充长度表示任务已完成的比例。",
+      "description": "总量可知时，用已完成量除以总量映射到轨道长度。总量未知时，可用循环动画表示仍在进行，避免给出虚假的精确百分比。",
+      "searchPhrases": [
+        "显示加载百分比",
+        "下载进度",
+        "完成度"
+      ],
+      "examples": [
+        {
+          "title": "完成比例",
+          "type": "demo",
+          "content": "progress",
+          "prompt": "显示文件上传的进度条，轨道上方同步显示百分比，达到 100% 时切换为完成状态。"
+        }
+      ]
+    },
+    {
+      "id": "wire",
+      "name": "线框模型",
+      "aliases": [
+        "Wireframe"
+      ],
+      "summary": "用可见的网格边线表现三维物体的结构。",
+      "description": "通过隐藏表面填充或叠加网格线，观察模型的分段、轮廓和拓扑分布。转动圆环来观察前后网格的投影变化。",
+      "searchPhrases": [
+        "网格线",
+        "三维线条",
+        "铁丝模型"
+      ],
+      "examples": [
+        {
+          "title": "旋转角度",
+          "type": "demo",
+          "content": "wire",
+          "prompt": "创建一个可旋转的三维圆环线框模型，用青色网格线和深色背景突出模型的结构。"
+        }
+      ]
+    },
+    {
+      "id": "typewriter",
+      "name": "打字机效果",
+      "aliases": [
+        "Typewriter Effect"
+      ],
+      "summary": "让文字逐字出现，控制对白与叙述的节奏。",
+      "description": "将字符串按可见字符逐个显示，常用于游戏对话和终端演示。长文本应提供跳过动画、直接显示全文的方式。",
+      "searchPhrases": [
+        "文字一个个出现",
+        "逐字显示",
+        "光标"
+      ],
+      "examples": [
+        {
+          "title": "显示速度",
+          "type": "demo",
+          "content": "typewriter",
+          "prompt": "在深色终端中逐字打出 Hello, world!，末尾保留闪烁的光标，可调打字速度。"
+        }
+      ]
+    },
+    {
+      "id": "whitespace",
+      "name": "留白",
+      "aliases": [
+        "Whitespace"
+      ],
+      "summary": "用元素之间的空白组织信息，引导视线。",
+      "description": "留白可以是任何背景色。把相关内容靠拢，在不同组之间拉开距离，即使不画分割线也能看出分组。",
+      "searchPhrases": [
+        "空隙",
+        "负空间",
+        "呼吸感",
+        "不拥挤"
+      ],
+      "examples": [
+        {
+          "title": "内容边距",
+          "type": "demo",
+          "content": "whitespace",
+          "prompt": "用相同的标题和三行摘要设计一张简洁卡片，允许调整卡片内边距，观察文字与边界之间的空间。"
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "name": "柔和阴影",
+      "aliases": [
+        "Soft Shadow"
+      ],
+      "summary": "通过边缘扩散的投影表现物体与背景的距离。",
+      "description": "阴影的偏移量暗示光线方向，模糊范围影响阴影软硬。多个大小和透明度不同的投影可以组合出较自然的悬浮感。",
+      "searchPhrases": [
+        "悬浮卡片",
+        "投影",
+        "立体感"
+      ],
+      "examples": [
+        {
+          "title": "悬浮高度",
+          "type": "demo",
+          "content": "shadow",
+          "prompt": "在浅色背景中放置一个圆角方块，随高度增加逐步增大阴影偏移量和模糊半径。"
+        }
+      ]
+    },
+    {
+      "id": "noise",
+      "name": "胶片颗粒",
+      "aliases": [
+        "Film Grain"
+      ],
+      "summary": "给平滑的画面叠加细小随机纹理。",
+      "description": "胶片的颗粒感源自成像材料的微观结构。数字图像中常通过叠加明暗噪声模拟。噪点过强会破坏细节和可读性。",
+      "searchPhrases": [
+        "磨砂噪点",
+        "复古胶片",
+        "粗糙质感"
+      ],
+      "examples": [
+        {
+          "title": "颗粒强度",
+          "type": "demo",
+          "content": "noise",
+          "prompt": "在落日色渐变上叠加一层细密的单色噪声，让画面呈现胶片颗粒感。"
+        }
+      ]
+    },
+    {
+      "id": "split",
+      "name": "色差",
+      "aliases": [
+        "Chromatic Aberration"
+      ],
+      "summary": "让边缘出现轻微的彩色错位。",
+      "description": "不同波长的光经镜头折射时成像位置可能不同。后期制作常通过偏移红、蓝通道模拟彩边，也可以把偏移放大用于表现信号干扰。",
+      "searchPhrases": [
+        "故障感",
+        "红蓝重影",
+        "RGB分离"
+      ],
+      "examples": [
+        {
+          "title": "通道偏移",
+          "type": "demo",
+          "content": "split",
+          "prompt": "在深色背景上绘制一行粗体字，让红色与青色通道反向水平偏移，保留清晰的白色主体。"
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "name": "缓存",
+      "aliases": [
+        "Cache"
+      ],
+      "summary": "保留可复用的结果，减少重复计算或读取。",
+      "description": "先用键查找缓存，命中时直接返回。未命中则读取原始数据并写回缓存。设计缓存时还要考虑过期与更新策略。",
+      "searchPhrases": [
+        "加速重复请求",
+        "缓存命中"
+      ],
+      "examples": [
+        {
+          "title": "读取流程",
+          "type": "text",
+          "content": "首次读取商品 42 时查询数据库并缓存 60 秒。10 秒后再次请求同一商品，直接返回缓存中的值。"
+        }
+      ]
+    },
+    {
+      "id": "idem",
+      "name": "幂等性",
+      "aliases": [
+        "Idempotency"
+      ],
+      "summary": "同一操作重复执行时，预期效果与执行一次相同。",
+      "description": "将数量设为 3，重复执行后仍是 3。将数量增加 1，则每次执行都会改变结果。判断幂等性时关注系统状态，响应内容可以不同。",
+      "searchPhrases": [
+        "重复提交",
+        "请求重试",
+        "重复扣款"
+      ],
+      "examples": [
+        {
+          "title": "重复请求",
+          "type": "text",
+          "content": "第一次 PUT /cart/42 将数量设为 3。因网络超时再次提交相同请求后，数量仍是 3。"
+        }
+      ]
+    },
+    {
+      "id": "queue",
+      "name": "消息队列",
+      "aliases": [
+        "Message Queue"
+      ],
+      "summary": "让任务先进入队列，再由消费者异步处理。",
+      "description": "生产者提交任务后可先返回，消费者根据可用能力取出任务。积压、重试和重复投递都需要单独考虑。",
+      "searchPhrases": [
+        "异步任务",
+        "削峰",
+        "排队"
+      ],
+      "examples": [
+        {
+          "title": "订单通知",
+          "type": "text",
+          "content": "下单服务写入订单后发布通知任务，邮件服务从队列取出任务再发送回执。短时积压不阻塞用户查看订单。"
+        }
+      ]
+    },
+    {
+      "id": "limit",
+      "name": "限流",
+      "aliases": [
+        "Rate Limiting"
+      ],
+      "summary": "限制一定时间内允许通过的请求数量。",
+      "description": "对用户或资源设定速率上限，可以降低短时间大量访问对服务的影响。应明确窗口、额度和超出额度后的行为。",
+      "searchPhrases": [
+        "请求太多",
+        "429",
+        "节流"
+      ],
+      "examples": [
+        {
+          "title": "固定窗口",
+          "type": "text",
+          "content": "某接口在每分钟内接受同一账号的前 30 次请求。第 31 次访问返回 429，并提示何时可以重试。"
+        }
+      ]
+    },
+    {
+      "id": "irony",
+      "name": "戏剧性反讽",
+      "aliases": [
+        "Dramatic Irony"
+      ],
+      "summary": "让观众掌握角色尚不知道的关键信息。",
+      "description": "角色的行动在其视角下完全合理，观众却能预见另一层后果。这种信息差既能制造悬念，也能产生喜剧效果。",
+      "searchPhrases": [
+        "观众知道真相角色不知道",
+        "信息差"
+      ],
+      "examples": [
+        {
+          "title": "门后的人",
+          "type": "text",
+          "content": "观众先看见失踪多年的哥哥藏到门后。妹妹走进来，笑着对母亲说：“他肯定忘了今天是你的生日。”门后的人捧着蛋糕，屏住呼吸。"
+        }
+      ]
+    },
+    {
+      "id": "foreshadow",
+      "name": "伏笔",
+      "aliases": [
+        "Foreshadowing"
+      ],
+      "summary": "提前埋下看似平常、后来会改变理解的线索。",
+      "description": "线索首次出现要能融入当下场景，再次出现时能让人回想起它的意义。过于醒目的提示容易提前暴露后续事件。",
+      "searchPhrases": [
+        "前后呼应",
+        "埋线索"
+      ],
+      "examples": [
+        {
+          "title": "慢了五分钟的钟",
+          "type": "text",
+          "content": "开场，店员习惯性地把墙上的钟拨快五分钟。结尾，侦探发现监控里这只钟显示的时间，恰好推翻了店员的不在场证明。"
+        }
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "环境叙事",
+      "aliases": [
+        "Environmental Storytelling"
+      ],
+      "summary": "用场景与物件的细节传递未被直接讲述的故事。",
+      "description": "玩家通过物件的位置、损耗与周围痕迹推断发生过的事情。可以先写下事件，再删除解释，只留下玩家能观察到的证据。",
+      "searchPhrases": [
+        "场景讲故事",
+        "没有对白"
+      ],
+      "examples": [
+        {
+          "title": "撤离后的车站",
+          "type": "text",
+          "content": "检票口还亮着绿灯，闸机上搭着一只儿童手套。站台尽头，一行小脚印突然消失，旁边的成人脚印变得更深。"
+        }
+      ]
+    },
+    {
+      "id": "loop",
+      "name": "核心循环",
+      "aliases": [
+        "Core Loop"
+      ],
+      "summary": "玩家反复进行的一组相互衔接的核心行为。",
+      "description": "一次循环的结果会改变下一次行动的机会或难度。先验证最短循环是否有趣，再增加外围的成长和奖励系统。",
+      "searchPhrases": [
+        "游戏玩法",
+        "重复反馈"
+      ],
+      "examples": [
+        {
+          "title": "探险循环",
+          "type": "text",
+          "content": "进入洞穴收集矿石，返回营地升级照明，带着更长的照明时间进入更深的洞穴。"
+        }
+      ]
+    }
+  ],
+  "collections": [
+    {
+      "id": "home",
+      "name": "首页导航",
+      "icon": "layers",
+      "description": "按领域浏览全部概念",
+      "items": [
+        {
+          "type": "collection",
+          "id": "frontend"
+        },
+        {
+          "type": "collection",
+          "id": "design"
+        },
+        {
+          "type": "collection",
+          "id": "3d"
+        },
+        {
+          "type": "collection",
+          "id": "game"
+        },
+        {
+          "type": "collection",
+          "id": "backend"
+        },
+        {
+          "type": "collection",
+          "id": "writing"
+        }
+      ]
+    },
+    {
+      "id": "frontend",
+      "name": "前端开发",
+      "icon": "code",
+      "description": "从页面布局到交互动效",
+      "items": [
+        {
+          "type": "collection",
+          "id": "ui"
+        },
+        {
+          "type": "collection",
+          "id": "motion"
+        },
+        {
+          "type": "concept",
+          "id": "glass"
+        },
+        {
+          "type": "concept",
+          "id": "mesh"
+        }
+      ]
+    },
+    {
+      "id": "design",
+      "name": "视觉设计",
+      "icon": "palette",
+      "description": "探索色彩、材质与空间层次",
+      "items": [
+        {
+          "type": "concept",
+          "id": "glass"
+        },
+        {
+          "type": "concept",
+          "id": "mesh"
+        },
+        {
+          "type": "collection",
+          "id": "ui"
+        },
+        {
+          "type": "concept",
+          "id": "whitespace"
+        },
+        {
+          "type": "concept",
+          "id": "shadow"
+        },
+        {
+          "type": "concept",
+          "id": "noise"
+        },
+        {
+          "type": "concept",
+          "id": "split"
+        }
+      ]
+    },
+    {
+      "id": "3d",
+      "name": "3D 图形",
+      "icon": "box",
+      "description": "观察渲染、镜头与光照",
+      "items": [
+        {
+          "type": "concept",
+          "id": "bloom"
+        },
+        {
+          "type": "concept",
+          "id": "dof"
+        },
+        {
+          "type": "concept",
+          "id": "wire"
+        },
+        {
+          "type": "concept",
+          "id": "particles"
+        },
+        {
+          "type": "concept",
+          "id": "split"
+        }
+      ]
+    },
+    {
+      "id": "game",
+      "name": "游戏开发",
+      "icon": "game",
+      "description": "理解游戏中的画面与玩法",
+      "items": [
+        {
+          "type": "concept",
+          "id": "parallax"
+        },
+        {
+          "type": "concept",
+          "id": "bloom"
+        },
+        {
+          "type": "concept",
+          "id": "particles"
+        },
+        {
+          "type": "concept",
+          "id": "loop"
+        },
+        {
+          "type": "concept",
+          "id": "environment"
+        },
+        {
+          "type": "concept",
+          "id": "typewriter"
+        }
+      ]
+    },
+    {
+      "id": "backend",
+      "name": "后端开发",
+      "icon": "server",
+      "description": "从实例理解系统如何响应请求",
+      "items": [
+        {
+          "type": "concept",
+          "id": "cache"
+        },
+        {
+          "type": "concept",
+          "id": "idem"
+        },
+        {
+          "type": "concept",
+          "id": "queue"
+        },
+        {
+          "type": "concept",
+          "id": "limit"
+        }
+      ]
+    },
+    {
+      "id": "writing",
+      "name": "剧本创作",
+      "icon": "pen",
+      "description": "从一场戏理解叙事手法",
+      "items": [
+        {
+          "type": "concept",
+          "id": "irony"
+        },
+        {
+          "type": "concept",
+          "id": "foreshadow"
+        },
+        {
+          "type": "concept",
+          "id": "environment"
+        }
+      ]
+    },
+    {
+      "id": "ui",
+      "name": "界面设计",
+      "icon": "layout",
+      "description": "常用组件与视觉反馈",
+      "items": [
+        {
+          "type": "concept",
+          "id": "skeleton"
+        },
+        {
+          "type": "concept",
+          "id": "tabs"
+        },
+        {
+          "type": "collection",
+          "id": "loading"
+        },
+        {
+          "type": "concept",
+          "id": "whitespace"
+        },
+        {
+          "type": "concept",
+          "id": "shadow"
+        }
+      ]
+    },
+    {
+      "id": "loading",
+      "name": "加载反馈",
+      "icon": "loader",
+      "description": "呈现等待中的状态与进度",
+      "items": [
+        {
+          "type": "concept",
+          "id": "skeleton"
+        },
+        {
+          "type": "concept",
+          "id": "progress"
+        }
+      ]
+    },
+    {
+      "id": "motion",
+      "name": "动效",
+      "icon": "sparkles",
+      "description": "用运动解释变化",
+      "items": [
+        {
+          "type": "concept",
+          "id": "parallax"
+        },
+        {
+          "type": "concept",
+          "id": "bezier"
+        },
+        {
+          "type": "concept",
+          "id": "particles"
+        },
+        {
+          "type": "concept",
+          "id": "typewriter"
+        }
+      ]
+    }
+  ]
+}
